@@ -8,7 +8,7 @@
 
 ---
 
-### 🛠️ Stack Tecnológico
+### tack Tecnológico
 
 <p align="left">
   <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" /></a>
@@ -19,16 +19,16 @@
 
 ---
 
-### 🚀 Proyectos Destacados
+### Proyectos Destacados
 
-* 💼 **Sistemas de Gestión Comercial (Full-Stack)**
+* *Sistemas de Gestión Comercial (Full-Stack)**
   * Desarrollo e implementación de arquitecturas completas de administración que integran módulos de facturación detallados, flujos lógicos de negocio y almacenamiento relacional estructurado.
-* 🏥 **Aplicaciones Médicas y de Escritorio**
+* **Aplicaciones Médicas y de Escritorio**
   * Modelado de sistemas interactivos utilizando programación orientada a objetos (POO), patrones de diseño y procedimientos almacenados optimizados en bases de datos.
 
 ---
 
-### 📊 Actividad y Estadísticas
+### Actividad y Estadísticas
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=cesss239zzz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estadísticas de GitHub" width="48%" />
